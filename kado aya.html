@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ultahnya istri wawan</title>
+  <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kado</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Tambahin ini -->
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Lexend', 'Playfair Display';
+      background: #F0EFEC;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .panel {
+      display: none;
+      text-align: center;
+      padding: 30px;
+      max-width: 600px;
+    }
+    .panel.active {
+      display: block;
+      animation: fadeIn 0.8s ease;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 16px;
+      margin: 20px 0;
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 12px;
+      background: #9CBEBD;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #a5abd6;
+    }
+    input {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+    textarea {
+      width: 100%;
+      height: 120px;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <!-- Panel 1: Password -->
+  <div class="panel active" id="panel1">
+     <img src="Bald scara 😍.jpg" alt="scara anjay mabar" style="max-width:200px;">
+    <h2>Hari ini hari apa?</h2>
+    <input type="password" id="passwordInput">
+    <br>
+    <button onclick="checkPassword()">selesai</button>
+  </div>
+
+<!-- Panel error kalau salah -->
+<div class="panel" id="errorPanel">
+  <img src="Bald scara 😍.jpg" alt="scara botak" style="max-width:200px;">
+  <p>salah anjir</p>
+  <button onclick="backToPassword()">Balik lagi </button>
+</div>
+
+<script>
+function checkPassword() {
+  const password = document.getElementById("passwordInput").value;
+  if (password === "23 September") { // ganti sama ultah temenmu
+    nextPanel(2); // langsung ke panel 2 kalau benar
+  } else {
+    document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+    document.getElementById("errorPanel").classList.add("active");
+  }
+}
+
+function backToPassword() {
+  document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+  document.getElementById("panel1").classList.add("active");
+}
+
+function nextPanel(number) {
+  document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+  document.getElementById("panel" + number).classList.add("active");
+}
+</script>
+
+  <!-- Panel 2: Ucapan Ultah -->
+  <div class="panel" id="panel2">
+    <h2>SELAMAT ULANG TAHUN AYA</h2>
+    <p>Selamat ulang tahun ke 17 ya Ayaaa, makasih banyak udah jadi temen yang baik banget buat aku. Maaf banget ya aku sering marah marah terus ngeluh ke kamu, tapi walaupun kurang suka kamu tetep tanggepin. Aku bangga banget kamu bisa menjalani hidup sampai sekarang, aku gak ada hak buat ngomong itu sih jujur. Tapi dari cerita cerita yang pernah kamu ceritain ke aku, kamu udah ngelaluin banyak banget. Aku bangga banget sama kamu karena berani cerita banyak ke aku, maaf ya aku terkesan maksa. Aku cuma gak mau kamu nahan banyak banyak, aku juga mau jadi tempat dimana kamu nyaman. Makasih ya udah cerita ke aku, maaf kalau jawaban aku sering kecewain kamu padahal aku yang suka nyuruh kamu cerita ke aku. Bisa aja orang lain kalau di posisi kamu gak bisa sekuat kamu, kamu itu keren banget tau? Jangan lakuin hal yang gak kamu suka, kalau kamu keberatan atau gak nyaman sama yang aku lakuin atau bilang, bilang aja langsung. Kalau aku nganggep kamu bercanda, kamu harus tetep bilang kayak "aku gak bercanda" atau gimana kek. Maaf ya kalau aku bikin kamu gak nyaman dan gak sadar. Aku sebenarnya tipe orang yang lumayan narsis, kek ngerasa aku terlalu baik buat orang lain (jarang), tapi aku ngerasa aku gak deserve buat jadi temen kamu, kamu tuh terlalu baik buat jadi temen aku. I know aku bukan main friends kamu (jangan sampe) karena diluar sana ada banyak banget yang lebih baik dari aku dari segi lebih dewasa, lebih pengertian, lebih asik dll. Semoga kamu bisa ketemu temen yang baik banget dan bisa match personality kamu, bisa ngerti kamu, gak bakal maksa kamu lakuin yang kamu gak mau. Ya pokoknya aku cuma mau bilang makasih ya udah bertahan, tolong jangan nyerah ya? Kalau kamu rasanya pengen nyerah, enggak, kepikiran buat nyerah kamu boleh banget cerita ke aku. Plis curhat ke aku, masa kamu doang yang ngedengerin cerita aku, gak adil banget bejir. Tapi ya, aku yakin BANGET wawan bangga banget sama kamu. Maaf ya kalau kali ini lebih pendek dari tahun lalu, nangis lagi ya bacanya (harus) </p>
+    <img src="Yuppiee.jpg" alt="ya gitu" style="max-width:200px;">
+    <br>
+    <button onclick="nextPanel(3)">masih kepo sama halaman selanjutnya?</button>
+  </div>
+
+  <!-- Panel 3: Yang aku suka dari kamu -->
+  <div class="panel" id="panel3">
+    <h2>Apa sih yang aku suka dari kamu?</h2>
+    <p> sebagai temen.</p>
+    <ul style="text-align:left;">
+      <li>kamu bersedia ngedengerin curhat gak jelas dan berulang ulang aku</li>
+      <li>kamu gak ninggalin aku padahal kalau itu orang lain pasti bakal</li>
+      <li>kamu ngasih aku saran dan ngebantuin aku keluar dari masalah aku</li>
+      <li>tapi kamu terlalu baik sampe jahat dikit aja sampe ngerasa bersalah banget</li>
+      <li>kamu juga banyak yang kamu suka aku juga suka</li>
+      <li>agak mesum tapi overall baik banget/li>
+    </ul>
+    <img src="slebeww.jpg" alt="scara melet mesum" style="max-width:200px;">
+    <br>
+    <button onclick="nextPanel(4)">Bentar lagi selesai kok</button>
+  </div>
+
+  <!-- Panel 4: Minta maaf -->
+  <div class="panel" id="panel4">
+    <h2>Mungkin aku sering ngomong ini, tapi aku mau minta maaf</h2>
+    <ul style="text-align:left;">
+      <li>maaf ya curhat gak jelas dan berulang ulang</li>
+      <li>maaf ya sebenarnya mungkin aja aku bisa ngatasin masalah tapi aku terlalu takut buat ngelakuin itu sendiri</li>
+      <li>maaf ya kalau aku kayak orang yang kurang bisa kamu jadiin sandaran</li>
+      <li>maaf ya kalau aku ngomong sesuatu yang kamu gak suka tapi gak sadar</li>
+      <li>maaf ya aku terlalu manja, pemarah dan clingy</li>
+    </ul>
+    <img src="download.jpg" alt="sekara meow" style="max-width:200px;">
+    <br>
+    <button onclick="nextPanel(5)">Abis ini selesai deh</button>
+  </div>
+
+  <!-- Panel 5: Tempat curhat -->
+  <div class="panel" id="panel5">
+    <h2>Kalau ada hal hal yang gak bisa kamu bilang ke orang, tapi ngeganggu kamu tulis aja disini</h2>
+    <p>cuma kamu doang yang bisa liat btw</p>
+    <textarea placeholder="Tulis di sini..."></textarea>
+  </div>
+</body>
+</html>
